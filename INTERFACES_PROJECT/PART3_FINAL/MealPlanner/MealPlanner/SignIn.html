@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to your Meal Planner account to manage your meals efficiently.">
+    <title>Meal Planner - Sign In</title>
+    <link rel="stylesheet" href="SignIn.css">
+</head>
+
+<body>
+    <main class="login-container">
+        <div class="logo">
+            <img src="logo2.png" alt="Meal Planner Logo">
+        </div>
+        <h2>SIGN IN TO YOUR ACCOUNT</h2>
+        <form class="login-form" action="index.html" method="GET">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+            <a href="ForgotPasswordMail.html" class="forgot-password">Forgot Your Password?</a>
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <div class="or-login">
+            <span>Or Login With</span>
+        </div>
+
+        <div class="social-login">
+            <a class="google-btn" href="/auth/google">
+                <img src="assets/images/google.png" alt="Login with Google"> GOOGLE
+            </a>
+            <a class="facebook-btn" href="/auth/facebook">
+                <img src="assets/images/facebook.png" alt="Login with Facebook"> FACEBOOK
+            </a>
+        </div>
+
+        <div class="register-link">
+            Don't Have an Account? <a href="CreateAccount.html">Register</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Meal Planner. Todos os Direitos Reservados.</p>
+    </footer>
+</body>
+
+</html>

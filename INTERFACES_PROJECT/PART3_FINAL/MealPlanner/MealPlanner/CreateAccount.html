@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to your Meal Planner account to manage your meals efficiently.">
+    <title>Meal Planner - Create Account</title>
+    <link rel="stylesheet" href="SignIn.css">
+    <script>
+        // Função para exibir o pop-up de confirmação
+        function handleFormSubmission(event) {
+            event.preventDefault(); // Impede o envio padrão do formulário
+
+            // Exibe o pop-up de confirmação
+            alert("Conta criada com sucesso!");
+
+            // Redireciona para a página de login
+            window.location.href = "SignIn.html";
+        }
+    </script>
+</head>
+
+<body>
+    <main class="login-container">
+        <div class="logo">
+            <img src="logo2.png" alt="Meal Planner Logo">
+        </div>
+        <h2>CREATE AN ACCOUNT</h2>
+        <form class="login-form" onsubmit="handleFormSubmission(event)" method="GET">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Create a username" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+            <label for="confirm_password">Confirm Password</label>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <a href="#" class="forgot-password">Terms and Conditions</a>
+            <button type="submit" class="login-btn">Create Account</button>
+    
+        </form>
+
+        <div class="register-link">
+            Already Have an Account? <a href="SignIn.html">Sign In</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Meal Planner. Todos os Direitos Reservados.</p>
+    </footer>
+</body>
+
+</html>

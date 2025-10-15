@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Meal Planner - Settings</title>
+    <!-- for icons  -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <!-- bootstrap  -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- for swiper slider  -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!-- fancy box  -->
+    <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+    <!-- custom css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="body-fixed">
+    <!-- start of header  -->
+    <header class="site-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2">
+                    <div class="header-logo">
+                        <a href="index.html">
+                            <img src="Logo.png" width="160" height="36" alt="Logo">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-10">
+                    <div class="main-navigation">
+                        <button class="menu-toggle"><span></span><span></span></button>
+                        <nav class="header-menu">
+                            <ul class="menu food-nav-menu">
+                                <li><a href="index.html#home">Home</a></li>
+                                <li><a href="index.html#recipes">Receitas</a></li>
+                                <li><a href="index.html#favorites">Favoritos</a></li>
+                                <li><a href="index.html#social">Social</a></li>
+                                <li><a href="index.html#funcionalities">Funcionalidades</a></li>
+                                <li><a href="index.html#contact">Contactos</a></li>
+                            </ul>                            
+                        </nav>
+                        <div class="header-right">
+                            <form action="#" class="header-search-form for-des">
+                                <input type="search" class="form-input" placeholder="Search Here...">
+                                <button type="submit">
+                                    <i class="uil uil-search"></i>
+                                </button>
+                            </form>
+                            <a href=WeekPlanner.html class="header-btn header-cart">
+                                <i class="uil uil-calendar-alt"></i>
+                                <span class="cart-number">3</span>
+                            </a>
+                            <a href="javascript:void(0)" class="header-btn">
+                                <i class="uil uil-user-md"></i>
+                            </a>
+                            <a href=Settings.html class="header-btn">
+                                <i class="uil uil-cog"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="settings section" id="settings">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="sec-title text-center mb-5">
+                        <p class="sec-sub-title mb-3">My Account</p>
+                        <h2 class="h2-title">My Account</h2>
+                        <i class="uil uil-user"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="account-details">
+                <div class="left-content">
+                    <div class="profile-picture">
+                        <i class="uil uil-user-circle"></i>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="right-content">
+                    <div class="info-item">
+                        <span class="info-label">USERNAME:</span>
+                        <span class="info-value">User1</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">EMAIL:</span>
+                        <span class="info-value">exempleemail@umaia.pt</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">PASSWORD:</span>
+                        <span class="info-value" id="password-field">********</span>
+                            <button class="password-toggle" id="toggle-password" aria-label="Toggle Password">
+                                <i class="uil uil-eye-slash"></i>
+                            </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="password.js"></script>
+    </section>
+    
+            <!-- footer starts  -->
+            <footer class="site-footer" id="contact">
+                <div class="top-footer section">
+                    <div class="sec-wp">
+                        <div class="container">
+                            <!-- Logo centralizado -->
+                            <div class="footer-logo text-center">
+                                <a href="index.html">
+                                    <img src="logo.png" alt="Meal Planner">
+                                </a>
+                            </div>
+                            <!-- Links horizontalmente -->
+                            <div class="footer-menu-links">
+                                <ul>
+                                    <li><a href="index.html#home">Home</a></li>
+                                    <li><a href="index.html#recipes">Receitas</a></li>
+                                    <li><a href="index.html#favorites">Favoritos</a></li>
+                                    <li><a href="index.html#social">Social</a></li>
+                                    <li><a href="index.html#funcionalities">Funcionalidades</a></li>
+                                    <li><a href="index.html#contact">Contactos</a></li>
+                                </ul>
+                            </div>
+                            <!-- Company horizontalmente -->
+                            <div class="footer-menu-company">
+                                <ul>
+                                    <li><a href="#">Terms & Conditions</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Cookie Policy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom-footer">
+                    <div class="container text-center">
+                        <div class="copyright-text">
+                            <p>Copyright &copy; 2024 <span class="name">MealPlanner.</span> Todos os Direitos Reservados.</p>
+                        </div>
+                        <button class="scrolltop"><i class="uil uil-angle-up"></i></button>
+                    </div>
+                </div>
+            </footer>            
+        </div>
+    </div>
+
+
+
+
+
+    <!-- jquery  -->
+    <script src="assets/js/jquery-3.5.1.min.js"></script>
+    <!-- bootstrap -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+
+    <!-- fontawesome  -->
+    <script src="assets/js/font-awesome.min.js"></script>
+
+    <!-- swiper slider  -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!-- mixitup -- filter  -->
+    <script src="assets/js/jquery.mixitup.min.js"></script>
+
+    <!-- fancy box  -->
+    <script src="assets/js/jquery.fancybox.min.js"></script>
+
+    <!-- parallax  -->
+    <script src="assets/js/parallax.min.js"></script>
+
+    <!-- gsap  -->
+    <script src="assets/js/gsap.min.js"></script>
+
+    <!-- scroll trigger  -->
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <!-- scroll to plugin  -->
+    <script src="assets/js/ScrollToPlugin.min.js"></script>
+    <!-- rellax  -->
+    <!-- <script src="assets/js/rellax.min.js"></script> -->
+    <!-- <script src="assets/js/rellax-custom.js"></script> -->
+    <!-- smooth scroll  -->
+    <script src="assets/js/smooth-scroll.js"></script>
+    <!-- custom js  -->
+    <script src="main.js"></script>
+
+</body>
+
+</html>
